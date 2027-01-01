@@ -7,7 +7,7 @@ into decisions people can act on. Today I'm a Senior Data Scientist at GDIT supp
 Command. Before that I spent nine years in the U.S. Air Force, first as an intelligence analyst and
 then as a data scientist, where I founded and led a data integration team.
 
-[Portfolio](https://nathaniel-stoddard.com) · [Résumé (PDF)](https://nathaniel-stoddard.com/resume/Nathaniel-Stoddard-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/nathaniel-stoddard/) · [Email](mailto:nathaniel.t.stoddard@gmail.com)
+[Portfolio](https://nathaniel-stoddard.com) · [LinkedIn](https://www.linkedin.com/in/nathaniel-stoddard/) · [Email](mailto:nathaniel.t.stoddard@gmail.com)
 
 ## Flagship projects
 
